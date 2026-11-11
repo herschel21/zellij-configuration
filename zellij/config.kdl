@@ -185,6 +185,10 @@ keybinds {
         bind "Ctrl g" { SwitchToMode "Locked"; }
         bind "Ctrl q" { Quit; }
         bind "Alt f" { ToggleFloatingPanes; }
+        bind "Alt Shift n" { MessagePlugin "notepad" { name "toggle"}
+}
+
+
         bind "Alt n" { NewPane; }
         bind "Alt i" { MoveTab "Left"; }
         bind "Alt o" { MoveTab "Right"; }
@@ -250,6 +254,10 @@ load_plugins {
     "file:/home/harshelm/.config/zellij/plugins/zellij-autolock.wasm"
     // "file:/path/to/my-plugin.wasm"
     // "https://example.com/my-plugin.wasm"
+}
+
+load_plugins {
+    "file:~/.config/zellij/plugins/notepad.wasm"
 }
 
 // Choose what to do when zellij receives SIGTERM, SIGINT, SIGQUIT or SIGHUP
@@ -396,7 +404,7 @@ theme "tokyo-night"
 // Path to the default editor to use to edit pane scrollbuffer
 // Default: $EDITOR or $VISUAL
 //
-// scrollback_editor "/usr/bin/vim"
+scrollback_editor "/snap/bin/nvim"
 
 // When attaching to an existing session with other users,
 // should the session be mirrored (true)
