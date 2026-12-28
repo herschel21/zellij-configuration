@@ -185,12 +185,6 @@ keybinds {
         bind "Ctrl g" { SwitchToMode "Locked"; }
         bind "Ctrl q" { Quit; }
         bind "Alt f" { ToggleFloatingPanes; }
-        bind "Alt Shift n" "Alt N" {
-            MessagePlugin "file:/home/harshel/.config/zellij/plugins/notepad.wasm" {
-                name "toggle";
-            }
-        }
-
 
         bind "Alt n" { NewPane; }
         bind "Alt i" { MoveTab "Left"; }
@@ -254,8 +248,6 @@ plugins {
 // Plugins to load in the background when a new session starts
 load_plugins {
     "zellij:link"
-    "file:/home/harshel/.config/zellij/plugins/zellij-autolock.wasm"
-    "file:/home/harshel/.config/zellij/plugins/notepad.wasm"
 
     // "file:/path/to/my-plugin.wasm"
     // "https://example.com/my-plugin.wasm"
